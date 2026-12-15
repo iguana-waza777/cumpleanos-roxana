@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Un pequeño archivo sobre Roxana. Cinco cualidades, una nota y una fecha para recordar.">
+  <title>ROXANA — Un pequeño archivo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true"><span></span></div>
+  <button class="music-control" type="button" aria-label="Activar música" aria-pressed="false"><span class="music-icon" aria-hidden="true">♫</span><span class="music-label">MÚSICA</span></button>
+  <audio id="soundtrack" autoplay loop preload="auto" aria-label="Música instrumental de fondo"></audio>
+
+  <main class="experience" id="experience">
+    <section class="scene cover" id="inicio" aria-labelledby="cover-title">
+      <div class="cover-rule rule-top" aria-hidden="true"></div>
+      <div class="cover-meta mono"><span>ARCHIVO PARTICULAR · Nº 015</span><span>15 DE DICIEMBRE</span></div>
+      <div class="cover-main">
+        <p class="eyebrow">UN PEQUEÑO ARCHIVO SOBRE ALGUIEN EXTRAORDINARIA</p>
+        <h1 id="cover-title">ROXANA<span>.</span></h1>
+        <div class="cover-sub"><i aria-hidden="true"></i><p>Algunas cosas que merecen<br>ser observadas con más atención.</p></div>
+      </div>
+      <div class="cover-edition mono"><span>UNA COLECCIÓN</span><span>EN CINCO PIEZAS</span><b>VOL. 15—12</b></div>
+      <a class="discover" href="#universo"><span>DESLIZA PARA DESCUBRIR</span><i aria-hidden="true">↓</i></a>
+      <div class="cover-seal" aria-hidden="true"><span>15</span><i></i><span>12</span></div>
+    </section>
+
+    <section class="scene universe" id="universo" aria-labelledby="universe-title">
+      <header class="scene-heading"><p class="eyebrow">EL CENTRO Y SUS CONSTELACIONES</p><h2 id="universe-title">Cinco formas de ser<span>.</span></h2><p>Una pequeña órbita de cualidades, reunidas alrededor de ti.</p></header>
+      <div class="orbit-stage" aria-label="Explora las cinco cualidades de Roxana">
+        <svg class="orbit-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="spoke-group"></g></svg>
+        <div class="orbit-halo" aria-hidden="true"></div>
+        <div class="orbit-center"><span class="center-kicker mono">EL SUJETO DE ESTUDIO</span><span class="center-name">ROXANA</span><span class="center-date mono">15 · 12</span></div>
+        <div class="orbit-nodes">
+          <button class="orbit-node" data-trait="0" aria-label="Explorar Inteligencia"><span class="node-num mono">01</span><span>INTELIGENCIA</span><i aria-hidden="true">↗</i></button>
+          <button class="orbit-node" data-trait="1" aria-label="Explorar Carácter"><span class="node-num mono">02</span><span>CARÁCTER</span><i aria-hidden="true">↗</i></button>
+          <button class="orbit-node" data-trait="2" aria-label="Explorar Determinación"><span class="node-num mono">03</span><span>DETERMINACIÓN</span><i aria-hidden="true">↗</i></button>
+          <button class="orbit-node" data-trait="3" aria-label="Explorar Espontaneidad"><span class="node-num mono">04</span><span>ESPONTANEIDAD</span><i aria-hidden="true">↗</i></button>
+          <button class="orbit-node" data-trait="4" aria-label="Explorar Esencia"><span class="node-num mono">05</span><span>ESENCIA</span><i aria-hidden="true">↗</i></button>
+        </div>
+      </div>
+      <p class="orbit-hint mono">ELIGE UNA CUALIDAD PARA ABRIR SU FICHA <span>↗</span></p>
+    </section>
+
+    <section class="scene trait-scene" id="coleccion" aria-label="Fichas de la colección">
+      <div class="trait-progress mono"><span class="trait-count">01 / 05</span><span class="trait-progress-line"><i></i></span><button type="button" class="back-orbit">↖ <span>CONSTELACIÓN</span></button></div>
+      <article class="trait-card trait-0" aria-live="polite" aria-atomic="true">
+        <div class="trait-art" aria-hidden="true"><span class="art-index mono"></span><div class="art-form"><i></i><i></i><i></i><i></i><i></i><b></b></div><span class="art-word mono"></span></div>
+        <div class="trait-copy"><p class="eyebrow">PIEZA <span class="piece-number">01</span> · COLECCIÓN PRIVADA</p><h2 class="trait-title">Inteligencia</h2><p class="trait-quote">«Una mente que no se conforma con cualquier respuesta».</p><p class="trait-description"></p><p class="trait-note mono"></p></div>
+      </article>
+      <nav class="trait-nav" aria-label="Navegar por las cualidades"><button type="button" class="trait-prev" aria-label="Cualidad anterior">← <span>ANTERIOR</span></button><div class="trait-dots" aria-label="Progreso de colección"></div><button type="button" class="trait-next" aria-label="Siguiente cualidad"><span>SIGUIENTE</span> →</button></nav>
+      <p class="trait-swipe mono">DESLIZA PARA CONTINUAR <span>↔</span></p>
+    </section>
+
+    <section class="scene letter-scene" id="nota" aria-labelledby="letter-title">
+      <div class="letter-overline"><span class="eyebrow">DESPUÉS DE LAS OBSERVACIONES</span><span class="mono">UNA NOTA PARA TI · 15.12</span></div>
+      <div class="letter-layout"><div class="letter-mark" aria-hidden="true">R<span>.</span></div><article class="letter-copy"><h2 id="letter-title">Roxana,</h2><p>Espero que este nuevo año de vida te traiga oportunidades, experiencias que valgan la pena y motivos para sentirte orgullosa de todo lo que vas construyendo.</p><p>Conserva esa inteligencia que te hace cuestionar, ese carácter que te distingue y esa espontaneidad que hace que nunca seas del todo predecible.</p><p>No pierdas aquello que te hace ser tú.</p><p>Que tengas un cumpleaños muy bonito.</p><p class="letter-signoff">¡Feliz cumpleaños!</p><details class="observations-mini"><summary>APÉNDICE · OBSERVACIONES NO TAN CIENTÍFICAS</summary><ul><li>Defender una postura: incluso después del cierre del debate.</li><li>Determinación: considerable.</li><li>Aceptar que tiene razón: pendiente de investigación.</li><li>Sorprender a quienes creen conocer todas sus reacciones: elevada.</li></ul><p>* Estudio de sobremesa. Cifras imaginarias.</p></details></article></div>
+      <a class="scene-next" href="#final">SEGUIR HASTA EL FINAL <span>↓</span></a>
+    </section>
+
+    <section class="scene finale" id="final" aria-labelledby="final-title"><div class="final-ring" aria-hidden="true"></div><p class="eyebrow">UNA FECHA · UNA OCASIÓN</p><div class="final-date">15<span>.</span>12</div><div class="final-rule"></div><h2 id="final-title">FELIZ CUMPLEAÑOS,<br><em>ROXANA.</em></h2><p class="final-note mono">QUE ESTE AÑO TE SORPRENDA PARA BIEN.</p><a class="restart" href="#inicio"><span>↑</span> VOLVER A RECORRER</a><span class="final-colophon mono">FIN DEL ARCHIVO · 001</span></section>
+  </main>
+</body>
+</html>
